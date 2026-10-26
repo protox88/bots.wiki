@@ -97,3 +97,6 @@ r/travel bots
 * https://www.reddit.com/user/ResoluteMouthpiece/
 * https://www.reddit.com/user/Hairy_Carpenter_6601/
 * https://www.reddit.com/user/Fun-Possibility-2765/
+* https://www.reddit.com/user/RegularlyDouble/
+* https://www.reddit.com/user/Organic_Cup_7979/
+* https://www.reddit.com/user/Green_Life1940/
