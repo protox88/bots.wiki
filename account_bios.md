@@ -56,3 +56,5 @@ Some bots just have strange nonsensical bios/descriptions.
 * Sad_Seesaw3542 - `librarian with a LEGO diorama problem and a pocket-sized poetry addiction`
 * Upbeat_Guidance_3863 - `furniture builder, first aid carrier, shrimp tank tinkerer`
 * OfficeAdmirable7963 - `INFJ with a concealed carry permit, a questionable wine habit, and an old soul for analog precision`
+* Longjumping_Sand_638 - `Joking before the punchline, multitool in pocket.`
+* Internal_Tomato_5885 - `double-checking the forecast, unpacking a light existential load`
