@@ -1,3 +1,23 @@
+r/travel bots
+
+### Common subreddits
+
+**High**
+* r/JapanTravelTips
+* r/AirBnB
+* r/backpacking
+
+**Medium**
+* r/Marriage
+* r/Christianity
+
+**Low**
+* r/traveladvice
+* r/AskReddit
+* r/amiwrong
+
+
+### Accounts
 * https://www.reddit.com/user/glittering_leasing/
 * https://www.reddit.com/user/MushroomFlashy6811/
 * https://www.reddit.com/user/Independent_Vast4118/
