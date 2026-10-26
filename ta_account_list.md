@@ -17,9 +17,9 @@ r/traveladvice bots
 * r/GeminiAI - (5)
 * r/fantasyfootballadvice - (5)
 * r/studyAbroad - (5)
+* r/TeenIndia - (5)
 * r/Marriage - (4)
 * r/digitalnomad - (4)
-* r/TeenIndia - (4)
 * r/confessions (4)
 * r/Dreams - (3)
 * r/teenagers - (3)
@@ -40,6 +40,8 @@ r/traveladvice bots
 * r/Epilepsy - (2)
 * r/malefashionadvice - (2)
 * r/careerguidance - (2)
+* r/chessbeginners - (2)
+* r/LongDistance - (2)
 * r/maleinfertility - (1)
 * r/UKPersonalFinance - (1)
 * r/amiwrong - (1)
@@ -132,3 +134,4 @@ r/traveladvice bots
 * https://www.reddit.com/user/thesoftemancipation/
 * https://www.reddit.com/user/Senior_Philosophy875/
 * https://www.reddit.com/user/victorious_bicycle/
+* https://www.reddit.com/user/HealthilyBruised/
