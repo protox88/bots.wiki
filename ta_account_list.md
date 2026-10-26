@@ -136,3 +136,4 @@ r/traveladvice bots
 * https://www.reddit.com/user/victorious_bicycle/
 * https://www.reddit.com/user/HealthilyBruised/
 * https://www.reddit.com/user/Fun_Safety134/
+* https://www.reddit.com/user/SoftlyInquisitive/
