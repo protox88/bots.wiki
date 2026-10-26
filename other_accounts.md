@@ -51,6 +51,7 @@ sometimes
 
 ### Accounts with less other subs in common:
 
+**r/awardtravel**
 * https://www.reddit.com/user/Curious-Two-2026/
 * https://www.reddit.com/user/Flaky_Suggestion3459/
 * https://www.reddit.com/user/Muted_Farm788/
@@ -62,13 +63,14 @@ sometimes
 * https://www.reddit.com/user/temptingdistributor/
 * https://www.reddit.com/user/OfficeAdmirable7963/
 * https://www.reddit.com/user/UnsuitableEarnings/
-  * r/awardtravel only
 
+
+**r/biltrewards**
 * https://www.reddit.com/user/IntentlyGodly/
 * https://www.reddit.com/user/TheAbstractedTempo/
 * https://www.reddit.com/user/LeadingInsanity21/
-  * r/biltrewards only
 
+**r/churning**
 * https://www.reddit.com/user/Existing_Flounder207/
 * https://www.reddit.com/user/Longjumping_Sand_638/
 * https://www.reddit.com/user/Icy-Wafer-5145/
@@ -79,7 +81,6 @@ sometimes
 * https://www.reddit.com/user/dutifulscenario439/
 * https://www.reddit.com/user/PatientlyVariable/
 * https://www.reddit.com/user/hesitant_chadwick/
-  * r/churning
 sometimes
   * r/passive_income
   * r/flipping
@@ -89,6 +90,5 @@ sometimes
 
 
 
-
+**r/creditcards**
 * https://www.reddit.com/user/Upbeat_Guidance_3863/
-  * r/creditcards
