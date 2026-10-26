@@ -2,7 +2,7 @@ r/traveladvice bots
 
 ### Comments
 
-* first set of comments: 
+* first set of comments:  https://imgur.com/a/91RtUI9
 
 ### Common subreddits
 
