@@ -39,6 +39,7 @@
   * r/managers
   * r/Venturex
   * r/Notion
+
 sometimes
   * r/Breakups
   * r/Marriage
@@ -81,6 +82,7 @@ sometimes
 * https://www.reddit.com/user/dutifulscenario439/
 * https://www.reddit.com/user/PatientlyVariable/
 * https://www.reddit.com/user/hesitant_chadwick/
+
 sometimes
   * r/passive_income
   * r/flipping
