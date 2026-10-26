@@ -38,3 +38,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * Effective-Raisin-869 - `alphabetizing things i can't control, critiquing plot holes in my own life`
 * Lonely_Spot_8656 - `gecko dad who paints big walls and drinks wine`
 * victorious_bicycle - `labels everything, charges nothing`
+* HealthilyBruised - `Sourdough starter named after a horror villain. Big dog, blunt advice, learning French when not losing Madden games.`
