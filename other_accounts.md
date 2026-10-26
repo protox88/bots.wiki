@@ -1,4 +1,6 @@
+### Comments
 
+* removed comments across the below subreddits: https://imgur.com/a/5eUSL4H
 
 ### Accounts with many subreddits in common
 
