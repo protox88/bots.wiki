@@ -10,6 +10,7 @@ r/travel bots
 **Medium**
 * r/Marriage
 * r/Christianity
+* r/studyAbroad
 
 **Low**
 * r/traveladvice
@@ -84,3 +85,6 @@ r/travel bots
 * https://www.reddit.com/user/RowdyArchipelago/
 * https://www.reddit.com/user/complex_completeness/
 * https://www.reddit.com/user/Overall_Arrival_7654/
+* https://www.reddit.com/user/SuddenDeveloper/
+* https://www.reddit.com/user/CleanCombination7072/
+* https://www.reddit.com/user/Slow_Discussion_632/
