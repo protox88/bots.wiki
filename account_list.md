@@ -131,3 +131,4 @@ r/travel bots
 * https://www.reddit.com/user/HastyPragmatism/
 * https://www.reddit.com/user/Aromatic-Reply3544/
 * https://www.reddit.com/user/StrangeGuidance8115/
+* https://www.reddit.com/user/FrighteningQuart/
