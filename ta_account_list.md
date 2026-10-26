@@ -20,11 +20,11 @@ r/traveladvice bots
 * r/TeenIndia - (5)
 * r/Marriage - (4)
 * r/digitalnomad - (4)
+* r/AskReddit - (4)
 * r/confessions (4)
 * r/Dreams - (3)
 * r/teenagers - (3)
 * r/latebloomerlesbians - (3)
-* r/AskReddit - (3)
 
 **Low**
 * r/aiwars - (2)
