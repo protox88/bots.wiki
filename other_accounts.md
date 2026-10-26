@@ -28,6 +28,7 @@
 * https://www.reddit.com/user/Intelligent_Oil7691/
 * https://www.reddit.com/user/Sad_Seesaw3542/
 * https://www.reddit.com/user/Only-Will-6786/
+* https://www.reddit.com/user/Internal_Tomato_5885/
   * r/awardtravel
   * r/CPA
   * r/SideProject
@@ -44,6 +45,8 @@ sometimes
   * r/ChaseSapphire
   * r/AskIreland 
   * r/Accounting
+  * r/creditcards
+  * r/churning
 
 ### Accounts with less other subs in common:
 
@@ -66,7 +69,25 @@ sometimes
   * r/biltrewards only
 
 * https://www.reddit.com/user/Existing_Flounder207/
+* https://www.reddit.com/user/Longjumping_Sand_638/
+* https://www.reddit.com/user/Icy-Wafer-5145/
+* https://www.reddit.com/user/GenerouslyWell/
+* https://www.reddit.com/user/No-Novel3910/
+* https://www.reddit.com/user/Fast_Trade_469/
+* https://www.reddit.com/user/Successful-Visit6072/
+* https://www.reddit.com/user/dutifulscenario439/
+* https://www.reddit.com/user/PatientlyVariable/
+* https://www.reddit.com/user/hesitant_chadwick/
   * r/churning
+sometimes
+  * r/passive_income
+  * r/flipping
+  * r/HENRYfinance
+  * r/creditcards
+  * r/Big4
+
+
+
 
 * https://www.reddit.com/user/Upbeat_Guidance_3863/
   * r/creditcards
