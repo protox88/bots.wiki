@@ -14,6 +14,20 @@
 * https://www.reddit.com/user/Excellent_Source_417/
 * https://www.reddit.com/user/Civil_Television2230/
 * https://www.reddit.com/user/Flaky_Suggestion3459/
+* https://www.reddit.com/user/New_Honeydew_429/
+* https://www.reddit.com/user/InterestingBerry1763/
+* https://www.reddit.com/user/Local_Contract5922/
+* https://www.reddit.com/user/Old-Variation-6377/
+* https://www.reddit.com/user/Impressive-Soft7250/
+* https://www.reddit.com/user/CatWorldly8761/
+* https://www.reddit.com/user/Alternative_Cod5397/
+* https://www.reddit.com/user/Rude-Custard-5046/
+* https://www.reddit.com/user/Direct_Tie_7935/
+* https://www.reddit.com/user/Fluid_Plantain_1194/
+* https://www.reddit.com/user/WindComfortable2408/
+* https://www.reddit.com/user/Intelligent_Oil7691/
+* https://www.reddit.com/user/Sad_Seesaw3542/
+* https://www.reddit.com/user/Only-Will-6786/
   * r/awardtravel
   * r/CPA
   * r/SideProject
@@ -28,13 +42,30 @@ sometimes
   * r/Breakups
   * r/Marriage
   * r/ChaseSapphire
+  * r/AskIreland 
+  * r/Accounting
 
 ### Accounts with less other subs in common:
+
 * https://www.reddit.com/user/Curious-Two-2026/
 * https://www.reddit.com/user/Flaky_Suggestion3459/
 * https://www.reddit.com/user/Muted_Farm788/
 * https://www.reddit.com/user/thunderous_formality/
+* https://www.reddit.com/user/ChemicalQuorum4368/
+* https://www.reddit.com/user/Klutzy-Sail9592/  >> NSFW
+* https://www.reddit.com/user/Immediate_Hour7863/
+* https://www.reddit.com/user/growingprivacy_0/
+* https://www.reddit.com/user/temptingdistributor/
+* https://www.reddit.com/user/OfficeAdmirable7963/
+  * r/awardtravel only
 
 * https://www.reddit.com/user/IntentlyGodly/
 * https://www.reddit.com/user/TheAbstractedTempo/
 * https://www.reddit.com/user/LeadingInsanity21/
+  * r/biltrewards only
+
+* https://www.reddit.com/user/Existing_Flounder207/
+  * r/churning
+
+* https://www.reddit.com/user/Upbeat_Guidance_3863/
+  * r/creditcards
