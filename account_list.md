@@ -149,3 +149,7 @@ r/travel bots
 * https://www.reddit.com/user/powerlessmanga/
 * https://www.reddit.com/user/merry_quilting/
 * https://www.reddit.com/user/DistressedVilla/ 
+* https://www.reddit.com/user/thestandingallegory/
+* https://www.reddit.com/user/bad_whereabouts/
+* https://www.reddit.com/user/thunderousformality/
+* https://www.reddit.com/user/Southern-Mousse-3818/
