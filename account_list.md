@@ -62,7 +62,7 @@ r/travel bots
 * https://www.reddit.com/user/OmniscientOwner/
 * https://www.reddit.com/user/Firm-Truth-9655/
 * https://www.reddit.com/user/fancy_phosphorus/
-* https://www.reddit.com/user/velvetaura78/
+* https://www.reddit.com/user/velvetaura78/ >> created top-level posts and even replies as OP
 * https://www.reddit.com/user/RobustBuyout/
 * https://www.reddit.com/user/subsequent_matron/
 * https://www.reddit.com/user/VigorousFutility/
@@ -88,3 +88,5 @@ r/travel bots
 * https://www.reddit.com/user/SuddenDeveloper/
 * https://www.reddit.com/user/CleanCombination7072/
 * https://www.reddit.com/user/Slow_Discussion_632/
+* https://www.reddit.com/user/windinggrocer/
+* https://www.reddit.com/user/physical_playing/
