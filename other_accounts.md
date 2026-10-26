@@ -55,7 +55,6 @@
 
 **r/awardtravel**
 * https://www.reddit.com/user/Curious-Two-2026/
-* https://www.reddit.com/user/Flaky_Suggestion3459/
 * https://www.reddit.com/user/Muted_Farm788/
 * https://www.reddit.com/user/thunderous_formality/
 * https://www.reddit.com/user/ChemicalQuorum4368/
