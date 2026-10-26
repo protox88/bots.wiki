@@ -41,3 +41,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * HealthilyBruised - `Sourdough starter named after a horror villain. Big dog, blunt advice, learning French when not losing Madden games.`
 * Fun_Safety134 - `Horse girl adjacent. Dad jokes locked and loaded. Observing strangers from a safe distance`
 * Sad-Appearance4637 - `RoastMe regular, shrimp tank enthusiast, trilingual and too blunt for my own good.`
+* Top_Wrangler_2506 - `lost in the woods looking for mushrooms that won’t kill me`
