@@ -1,5 +1,9 @@
 r/traveladvice bots
 
+### Comments
+
+* first set of comments: 
+
 ### Common subreddits
 
 **High**
@@ -9,18 +13,33 @@ r/traveladvice bots
 **Medium**
 * r/travel
 * r/backpacking
+* r/Christianity
+* r/GeminiAI - (5)
+* r/fantasyfootballadvice - (5)
+* r/studyAbroad - (5)
 * r/Marriage - (4)
-* r/studyAbroad - (3)
-* r/GeminiAI - (3)
+* r/digitalnomad - (4)
+* r/TeenIndia - (4)
+* r/confessions (4)
 * r/Dreams - (3)
-* r/digitalnomad - (3)
+* r/teenagers - (3)
+* r/latebloomerlesbians - (3)
+* r/AskReddit - (3)
 
 **Low**
 * r/aiwars - (2)
 * r/Nursing - (2)
-* r/AskReddit - (2)
-* r/latebloomerlesbians - (2)
-* r/fantasyfootballadvice - (2)
+* r/drunk - (2)
+* r/referralcodes (2)
+* r/eagles - (2)
+* r/CatAdvice - (2)
+* r/venting - (2)
+* r/Christian - (2)
+* r/LocalLLM - (2)
+* r/relationships - (2)
+* r/Epilepsy - (2)
+* r/malefashionadvice - (2)
+* r/careerguidance - (2)
 * r/maleinfertility - (1)
 * r/UKPersonalFinance - (1)
 * r/amiwrong - (1)
@@ -32,12 +51,10 @@ r/traveladvice bots
 * r/Chase - (1)
 * r/dadjokes - (1)
 * r/offmychest - (1)
-* r/Epilepsy - (1)
 * r/Steam - (1)
 * r/RomanceBooks - (1)
 * r/laptops - (1)
 * r/askanything - (1)
-* r/Christian - (1)
 * r/recruitinghell - (1)
 * r/NFLv2 - (1)
 * r/Guitar - (1)
@@ -49,26 +66,20 @@ r/traveladvice bots
 * r/Invisalign - (1)
 * r/leagueoflegends - (1)
 * r/autism - (1)
-* r/drunk - (1)
 * r/fayetteville - (1)
 * r/canucks - (1)
 * r/AppleWatch - (1)
-* r/LocalLLM - (1)
 * r/smoking - (1)
 * r/advice - (1)
 * r/workout - (1)
-* r/eagles - (1)
 * r/FanFiction - (1)
 * r/fragrance
-* r/CatAdvice
-* r/TeenIndia
 * r/fasting
 * r/AustralianMakeup
 * r/CasualConversation
 * r/linkedin
 * r/chinesefood
 * r/AskIreland
-* r/careerguidance
 
 
 ### Accounts
@@ -103,3 +114,21 @@ r/traveladvice bots
 * https://www.reddit.com/user/BothKnocking/
 * https://www.reddit.com/user/Hairy_Carpenter_6601/
 * https://www.reddit.com/user/Fun-Possibility-2765/
+* https://www.reddit.com/user/Agitated_Builder7349/
+* https://www.reddit.com/user/RegularlyDouble/
+* https://www.reddit.com/user/Hard-to-findDiscord/
+* https://www.reddit.com/user/No-Honey-7727/
+* https://www.reddit.com/user/Eastern_Block_6232/
+* https://www.reddit.com/user/InstinctivePotassium/
+* https://www.reddit.com/user/ExoticStatus5127/ >> created top-level post
+* https://www.reddit.com/user/Which_Education_2862/
+* https://www.reddit.com/user/Firm-Truth-9655/
+* https://www.reddit.com/user/Signal-Fig9620/
+* https://www.reddit.com/user/Effective-Raisin-869/
+* https://www.reddit.com/user/Lonely_Spot_8656/
+* https://www.reddit.com/user/complex_completeness/
+* https://www.reddit.com/user/Organic_Cup_7979/
+* https://www.reddit.com/user/Green_Life1940/
+* https://www.reddit.com/user/thesoftemancipation/
+* https://www.reddit.com/user/Senior_Philosophy875/
+* https://www.reddit.com/user/victorious_bicycle/
