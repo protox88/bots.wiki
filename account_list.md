@@ -18,9 +18,6 @@ r/travel bots
 * r/traveladvice
 * r/AskReddit
 
-**Low**
-* r/amiwrong
-
 
 ### Accounts
 * https://www.reddit.com/user/glittering_leasing/
