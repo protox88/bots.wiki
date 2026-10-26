@@ -29,3 +29,12 @@ Some bots just have strange nonsensical bios/descriptions.
 * physical_playing - `fermenting something in the back of the fridge again`
 * UnsteadyStorey - `bacon apologist, VR rabbit holes, blunt advice dispenser`
 * Green_Life1940 - `fix things before they break, avoid things that break me, one day at a time`
+* TeamFunny4996 - `forest floor logic. late night kickoffs. reverse chronological everything`
+* parcel_of_hands - `tuning carburetors and oscillators`
+* BothKnocking - `married, meal preps on autopilot, and overly prepared for small emergencies`
+* Agitated_Builder7349 - `Pastry chef, early riser. Color-coded spice jars. Porsche daydreams and celtic harp evenings.`
+* ExoticStatus5127 - `coffee at midnight, beats in the basement`
+* Which_Education_2862 - `spicy food ambassador, probably lost in a meadow somewhere`
+* Effective-Raisin-869 - `alphabetizing things i can't control, critiquing plot holes in my own life`
+* Lonely_Spot_8656 - `gecko dad who paints big walls and drinks wine`
+* victorious_bicycle - `labels everything, charges nothing`
