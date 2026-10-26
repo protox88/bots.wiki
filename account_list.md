@@ -11,10 +11,10 @@ r/travel bots
 * r/Marriage
 * r/Christianity
 * r/studyAbroad
-
-**Low**
 * r/traveladvice
 * r/AskReddit
+
+**Low**
 * r/amiwrong
 
 
@@ -90,3 +90,10 @@ r/travel bots
 * https://www.reddit.com/user/Slow_Discussion_632/
 * https://www.reddit.com/user/windinggrocer/
 * https://www.reddit.com/user/physical_playing/
+* https://www.reddit.com/user/UnsteadyStorey/
+* https://www.reddit.com/user/Classic_Ad_8689/
+* https://www.reddit.com/user/ReproachfullyCheer/
+* https://www.reddit.com/user/themagentaretirement/
+* https://www.reddit.com/user/ResoluteMouthpiece/
+* https://www.reddit.com/user/Hairy_Carpenter_6601/
+* https://www.reddit.com/user/Fun-Possibility-2765/
