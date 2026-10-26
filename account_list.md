@@ -101,3 +101,4 @@ r/travel bots
 * https://www.reddit.com/user/RegularlyDouble/
 * https://www.reddit.com/user/Organic_Cup_7979/
 * https://www.reddit.com/user/Green_Life1940/
+* https://www.reddit.com/user/HealthilyBruised/
