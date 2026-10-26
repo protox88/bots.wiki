@@ -57,6 +57,7 @@ sometimes
 * https://www.reddit.com/user/growingprivacy_0/
 * https://www.reddit.com/user/temptingdistributor/
 * https://www.reddit.com/user/OfficeAdmirable7963/
+* https://www.reddit.com/user/UnsuitableEarnings/
   * r/awardtravel only
 
 * https://www.reddit.com/user/IntentlyGodly/
