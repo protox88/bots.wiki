@@ -9,12 +9,18 @@ r/traveladvice bots
 **Medium**
 * r/travel
 * r/backpacking
+* r/Marriage - (4)
 * r/studyAbroad - (3)
+* r/GeminiAI - (3)
+* r/Dreams - (3)
+* r/digitalnomad - (3)
 
 **Low**
-* r/Dreams - (2)
-* r/Marriage - (2)
 * r/aiwars - (2)
+* r/Nursing - (2)
+* r/AskReddit - (2)
+* r/latebloomerlesbians - (2)
+* r/fantasyfootballadvice - (2)
 * r/maleinfertility - (1)
 * r/UKPersonalFinance - (1)
 * r/amiwrong - (1)
@@ -39,7 +45,6 @@ r/traveladvice bots
 * r/Accounting - (1)
 * r/drawing - (1)
 * r/nova - (1)
-* r/AskReddit - (1)
 * r/RescueDogs - (1)
 * r/Invisalign - (1)
 * r/leagueoflegends - (1)
@@ -49,12 +54,21 @@ r/traveladvice bots
 * r/canucks - (1)
 * r/AppleWatch - (1)
 * r/LocalLLM - (1)
-* r/GeminiAI - (1)
 * r/smoking - (1)
 * r/advice - (1)
 * r/workout - (1)
 * r/eagles - (1)
 * r/FanFiction - (1)
+* r/fragrance
+* r/CatAdvice
+* r/TeenIndia
+* r/fasting
+* r/AustralianMakeup
+* r/CasualConversation
+* r/linkedin
+* r/chinesefood
+* r/AskIreland
+* r/careerguidance
 
 
 ### Accounts
@@ -74,3 +88,18 @@ r/traveladvice bots
 * https://www.reddit.com/user/ResoluteMouthpiece/
 * https://www.reddit.com/user/Lower-Fennel8746/
 * https://www.reddit.com/user/TheEtherealOperation/ >> created top-level post
+* https://www.reddit.com/user/stabletoxicity/
+* https://www.reddit.com/user/Overall_Arrival_7654/
+* https://www.reddit.com/user/Active_Jury3265/
+* https://www.reddit.com/user/gloomy_stimulus/
+* https://www.reddit.com/user/quietsoak78/ >> created top-level posts
+* https://www.reddit.com/user/thequarrelsomejoseph/
+* https://www.reddit.com/user/UnsteadyStorey/
+* https://www.reddit.com/user/Classic_Ad_8689/
+* https://www.reddit.com/user/ReproachfullyCheer/
+* https://www.reddit.com/user/warmly_deadly_comer/
+* https://www.reddit.com/user/themagentaretirement/
+* https://www.reddit.com/user/ResoluteMouthpiece/
+* https://www.reddit.com/user/BothKnocking/
+* https://www.reddit.com/user/Hairy_Carpenter_6601/
+* https://www.reddit.com/user/Fun-Possibility-2765/
