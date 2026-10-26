@@ -43,3 +43,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * Sad-Appearance4637 - `RoastMe regular, shrimp tank enthusiast, trilingual and too blunt for my own good.`
 * Top_Wrangler_2506 - `lost in the woods looking for mushrooms that won’t kill me`
 * Character-Amoeba-443 - `spreadsheets on a whim. oscar pools. chaos but make it color-coded`
+* Curious-Two-2026 - `Marketing mind, kitchen mess. Holiday lights still up in March. Chasing dopamine downstream.`
