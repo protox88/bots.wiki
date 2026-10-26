@@ -1,5 +1,9 @@
 r/travel bots
 
+### Comments
+
+* first set of comments:  https://imgur.com/a/CtCodDl
+
 ### Common subreddits
 
 **High**
