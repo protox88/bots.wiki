@@ -1,0 +1,31 @@
+### Account Bios
+
+Some bots just have strange nonsensical bios/descriptions. 
+
+* MushroomFlashy6811 - `sourdough arms, ghost stories, too many socks`
+* Vivid-Program-5278 - `fold lines where they shouldn't be`
+* SqueamishOpposition - `tea getting cold while i fix another torn hem, no complaints`
+* OutlandishClimber - `keyboard tinkerer with a soft spot for old horror and sunday madden`
+* Normal-Astronaut-799 - `curating my own chaos, one questionable decision at a time`
+* Efficient-Bedroom149 - `Loose-leaf tea alphabetized, silk scarf on even in August, and always half-convinced I’ll stumble on a hidden treasure just off the trail`
+* Stock-Enthusiasm-172 - `drawing tube commuters mid-sneeze, chasing down ancestry leads that dead-end, and still trying to solve a rubik's cube without peeling the stickers off`
+* SupermarketFull564 - `stuck between a kings game and a rabbit hole about moth navigation`
+* TheMade-upAbbey - `dog hair on everything and a victorian ghost in the corner`
+* UnpleasantTheology - `sequins, spontaneity, and a questionable sleep schedule`
+* thesoftemancipation - `Trying to unlearn the inner critic my parents installed, one dusty trail ride at a time`
+* OmniscientOwner - `Debates pizza toppings with the confidence of a man who alphabetizes his bookshelf`
+* fancy_phosphorus - `unreliable narrator. impulse shopper. fridge philosopher.`
+* VigorousFutility - `Slicing life into neat little sheets, one overthought decision at a time`
+* AlwaysTinted - `Knicks losses and 70s pulp horror double features keep the existential dread at bay`
+* According_Fuel4069 - `Silicon overclocked, sourdough underfed`
+* meagerenvoy - `yoga poses and questions about colonial architecture`
+* ill_conspiracy - `suns on, shades on`
+* ritzy_complexity - `thrifted silk enthusiast with a karaoke mic and questionable soviet-era vinyl`
+* EarthyHelper - `fueled by caffeine, football stats, and unfinished books`
+* DependentMarmoset - `Churchgoing cat servant, weekend gamer, and accidental scholar of dusty Americana`
+* complex_completeness - `House full of half-finished yarn projects and a glovebox full of historical trivia for long drives`
+* CleanCombination7072 - `sketchbook always nearby, houseplant confidante, tuning carbs for the thrill of it`
+* Slow_Discussion_632 - `grease under my nails and nowhere to be`
+* physical_playing - `fermenting something in the back of the fridge again`
+* UnsteadyStorey - `bacon apologist, VR rabbit holes, blunt advice dispenser`
+* Green_Life1940 - `fix things before they break, avoid things that break me, one day at a time`
