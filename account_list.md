@@ -108,3 +108,24 @@ r/travel bots
 * https://www.reddit.com/user/theteeminglogic/
 * https://www.reddit.com/user/EmploymentPerfect131/
 * https://www.reddit.com/user/SoftlyInquisitive/
+
+**26-Oct-26**
+* https://www.reddit.com/user/PettyLobster/
+* https://www.reddit.com/user/LimplySelf-assured/
+* https://www.reddit.com/user/OrdinaryTown61/  >> this guy used "color code stock drawer" as an analogy, saw the same one on another bot
+* https://www.reddit.com/user/Objective_Yak_7134/
+* https://www.reddit.com/user/Strange_Library_6546/
+* https://www.reddit.com/user/QuizzicallyDense/
+* https://www.reddit.com/user/NeedlessDaddy/
+* https://www.reddit.com/user/fixed_gunman/
+* https://www.reddit.com/user/FirmAd2576/
+* https://www.reddit.com/user/DepartureCold958/
+* https://www.reddit.com/user/NegativeWaltz2247/
+* https://www.reddit.com/user/No-Performer-4749/
+* https://www.reddit.com/user/HeadyPlaying/
+* https://www.reddit.com/user/PuzzledBases/
+* https://www.reddit.com/user/MoralRanger/
+* https://www.reddit.com/user/Pleasant-Extent-9246/
+* https://www.reddit.com/user/SoftlyInquisitive/
+* https://www.reddit.com/user/HastyPragmatism/
+* https://www.reddit.com/user/Aromatic-Reply3544/
