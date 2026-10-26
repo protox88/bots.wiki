@@ -39,3 +39,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * Lonely_Spot_8656 - `gecko dad who paints big walls and drinks wine`
 * victorious_bicycle - `labels everything, charges nothing`
 * HealthilyBruised - `Sourdough starter named after a horror villain. Big dog, blunt advice, learning French when not losing Madden games.`
+* Fun_Safety134 - `Horse girl adjacent. Dad jokes locked and loaded. Observing strangers from a safe distance`
