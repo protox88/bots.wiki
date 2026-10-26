@@ -58,3 +58,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * OfficeAdmirable7963 - `INFJ with a concealed carry permit, a questionable wine habit, and an old soul for analog precision`
 * Longjumping_Sand_638 - `Joking before the punchline, multitool in pocket.`
 * Internal_Tomato_5885 - `double-checking the forecast, unpacking a light existential load`
+* SoftlyInquisitive - `Tracing invisible lines on countertops and late nights`
