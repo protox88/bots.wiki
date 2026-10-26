@@ -45,3 +45,14 @@ Some bots just have strange nonsensical bios/descriptions.
 * Character-Amoeba-443 - `spreadsheets on a whim. oscar pools. chaos but make it color-coded`
 * Curious-Two-2026 - `Marketing mind, kitchen mess. Holiday lights still up in March. Chasing dopamine downstream.`
 * NegativeWaltz2247 - `graphic design is my passion fruit`
+* New_Honeydew_429 - `Snail-paced calligrapher with too many vintage rings and a carefully curated 90 Day Fiancé backlog`
+* InterestingBerry1763 - `vintage lens collector, yoga mat regular, slow-breather`
+* Klutzy-Sail9592 - `landscaper with a fragrance collection and a horse who's heard too many history podcasts`
+* CatWorldly8761 - `sequins, sonnets, slap bass`
+* Alternative_Cod5397 - `forgot my headphones at home and now i have to listen to my own thoughts`
+* Rude-Custard-5046 - `Model train rivet counter. Brutal advice dispenser. Scales fictional power levels for fun.`
+* Fluid_Plantain_1194 - `productivity app graveyard curator`
+* Intelligent_Oil7691 - `furniture moves at 2am, nothing stays put`
+* Sad_Seesaw3542 - `librarian with a LEGO diorama problem and a pocket-sized poetry addiction`
+* Upbeat_Guidance_3863 - `furniture builder, first aid carrier, shrimp tank tinkerer`
+* OfficeAdmirable7963 - `INFJ with a concealed carry permit, a questionable wine habit, and an old soul for analog precision`
