@@ -8,10 +8,16 @@ r/traveladvice bots
 
 **Medium**
 * r/travel
+* r/backpacking
+* r/studyAbroad - (3)
 
 **Low**
-* r/backpacking
-* r/studyAbroad - (2)
+* r/Dreams - (2)
+* r/Marriage - (2)
+* r/aiwars - (2)
+* r/maleinfertility - (1)
+* r/UKPersonalFinance - (1)
+* r/amiwrong - (1)
 * r/solotravel - (1)
 * r/bisexual - (1)
 * r/hyrox - (1)
@@ -35,6 +41,20 @@ r/traveladvice bots
 * r/nova - (1)
 * r/AskReddit - (1)
 * r/RescueDogs - (1)
+* r/Invisalign - (1)
+* r/leagueoflegends - (1)
+* r/autism - (1)
+* r/drunk - (1)
+* r/fayetteville - (1)
+* r/canucks - (1)
+* r/AppleWatch - (1)
+* r/LocalLLM - (1)
+* r/GeminiAI - (1)
+* r/smoking - (1)
+* r/advice - (1)
+* r/workout - (1)
+* r/eagles - (1)
+* r/FanFiction - (1)
 
 
 ### Accounts
@@ -47,3 +67,10 @@ r/traveladvice bots
 * https://www.reddit.com/user/RightPrototype/
 * https://www.reddit.com/user/Slow_Discussion_632/
 * https://www.reddit.com/user/windinggrocer/
+* https://www.reddit.com/user/ArrogantQuorum1/
+* https://www.reddit.com/user/physical_playing/
+* https://www.reddit.com/user/Impossible-Angle-1/
+* https://www.reddit.com/user/VirtualOutpost/
+* https://www.reddit.com/user/ResoluteMouthpiece/
+* https://www.reddit.com/user/Lower-Fennel8746/
+* https://www.reddit.com/user/TheEtherealOperation/ >> created top-level post
