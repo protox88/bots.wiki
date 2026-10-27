@@ -154,3 +154,6 @@
 * https://www.reddit.com/user/thunderousformality/
 * https://www.reddit.com/user/Southern-Mousse-3818/
 * https://www.reddit.com/user/WasteLock7297/
+* https://www.reddit.com/user/pertinent_bicycle/
+* https://www.reddit.com/user/fertileresidency/
+* https://www.reddit.com/user/AnyOne27/
