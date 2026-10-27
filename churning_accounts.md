@@ -31,7 +31,6 @@
 * https://www.reddit.com/user/scooby-dum
 * https://www.reddit.com/user/HeavyFollowing6560
 * https://www.reddit.com/user/gamyheath
-* https://www.reddit.com/user/pigeo000
 * https://www.reddit.com/user/Due-Culture-8571
 * https://www.reddit.com/user/absent_estimation
 * https://www.reddit.com/user/nine_apologise
