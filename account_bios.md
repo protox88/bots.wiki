@@ -66,3 +66,5 @@ Some bots just have strange nonsensical bios/descriptions.
 * WateryOrganisation - `Books arranged by color, spontaneous road trips, calculating odds on fourth down`
 * Far_Simple1228 - `productivity rituals and a half-finished materia collection`
 * Typical-Original-830 - `napkin ideas, morning haze, low attention span`
+* Available_Bed_6227 - `waves and code and occasional bad ideas`
+* Kooky_Concept8112 - `Sock drawer is a mess but my fantasy roster is pristine.`
