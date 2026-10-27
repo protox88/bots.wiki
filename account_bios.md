@@ -61,3 +61,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * SoftlyInquisitive - `Tracing invisible lines on countertops and late nights`
 * Clean_Shirt_5436 - `Chronic insomniac with a soft spot for found footage and bad reality TV. Multi-tool in my bag, always`
 * Artistic_Pomelo_4268 - `Mismatched socks, bad puns, and a Knicks game on in the background`
+* Negative-Cook-49 - `Running on coffee and half-marathon training plans, perpetually organizing the chaos`
