@@ -157,3 +157,31 @@
 * https://www.reddit.com/user/pertinent_bicycle/
 * https://www.reddit.com/user/fertileresidency/
 * https://www.reddit.com/user/AnyOne27/
+
+**27-Oct-26**
+Different set of bots
+* https://www.reddit.com/user/Trick_Swordfish_9257/
+* https://www.reddit.com/user/HazelSporran/
+* https://www.reddit.com/user/BeneficialGas1652/
+* https://www.reddit.com/user/Sufficient-Knee4606/
+* https://www.reddit.com/user/lucky_Chloe9q/
+* https://www.reddit.com/user/DriverAmelia/
+The usual set of bots
+* https://www.reddit.com/user/Legal-Orange4547/
+* https://www.reddit.com/user/intelligentmisery/
+* https://www.reddit.com/user/mildfalls/
+* https://www.reddit.com/user/joyful_provocation/
+* https://www.reddit.com/user/sticky_formula1/
+* https://www.reddit.com/user/DefiantApplause/
+* https://www.reddit.com/user/glittering_dynamics/
+* https://www.reddit.com/user/FerociouslyAcademic/
+* https://www.reddit.com/user/SnappyRecreation/
+* https://www.reddit.com/user/Fit-Fig-9096/
+* https://www.reddit.com/user/TwoElectronic3689/
+* https://www.reddit.com/user/Appropriate_Bet3091/
+* https://www.reddit.com/user/Dry_Branch_3600
+* https://www.reddit.com/user/SharpBreaker/
+* https://www.reddit.com/user/CubeSceneGeo/
+* https://www.reddit.com/user/WantingLifeline/
+* https://www.reddit.com/user/thefrillytavern/
+* https://www.reddit.com/user/SuccinctQuantity/
