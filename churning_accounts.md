@@ -1,11 +1,21 @@
-### Accounts 
+# r/churning bots
 
+### Common subreddits
 
-**Accounts that post in r/churning** also post in:
+**High**
 * r/passive_income
 * r/flipping
 * r/beermoneyglobal
 
+**Low**
+* r/HENRYfinance
+* r/creditcards
+* r/Big4
+* r/workout
+* r/MechanicAdvice
+* r/widowers
+
+### Accounts 
 
 * https://www.reddit.com/user/Existing_Flounder207/
 * https://www.reddit.com/user/Longjumping_Sand_638/
@@ -148,10 +158,3 @@
 * https://www.reddit.com/user/PM_ME_YOUR_CORRELATI
 * https://www.reddit.com/user/ZookeepergameBig3197
 * https://www.reddit.com/user/PackerBacker77
-* _sometimes_
-  * r/HENRYfinance
-  * r/creditcards
-  * r/Big4
-  * r/workout
-  * r/MechanicAdvice
-  * r/widowers
