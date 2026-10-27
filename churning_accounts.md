@@ -6,23 +6,25 @@
 * r/passive_income
 * r/flipping
 * r/beermoneyglobal
+* r/FetchReward
 
 **Medium**
-* r/FetchReward
 * r/microsaas
 * r/Breakups
+* r/duolingo
+* r/fantasyfootballadvice
+* r/widowers
 
 **Low**
-* r/HENRYfinance
-* r/creditcards
-* r/Big4
+* r/InboxDollars
+* r/gotpaidonline
 * r/workout
 * r/MechanicAdvice
-* r/widowers
 * r/Mommit
 * r/povertyfinance
 * r/Accounting
 * r/Monopoly_GO
+* r/buildapc
 
 ### Accounts 
 
@@ -97,13 +99,11 @@
 * https://www.reddit.com/user/Admirable_Carpet_540
 * https://www.reddit.com/user/TheBrokenPhosphorus
 * https://www.reddit.com/user/ornatehonesty_7
-* https://www.reddit.com/user/jefference
 * https://www.reddit.com/user/EquipmentFun9258
 * https://www.reddit.com/user/Existing_Flounder207
 * https://www.reddit.com/user/No-Yam-2557
 * https://www.reddit.com/user/Awkward_Direction213
 * https://www.reddit.com/user/SynonymousDuck
-* https://www.reddit.com/user/I_AM_EASILY_EXCITED
 * https://www.reddit.com/user/Neither-Walrus9492
 * https://www.reddit.com/user/ActionNumerous4385
 * https://www.reddit.com/user/CircularProjection
@@ -161,7 +161,5 @@
 * https://www.reddit.com/user/Connect-Beat-1896
 * https://www.reddit.com/user/Inside_Image_1384
 * https://www.reddit.com/user/ElectricalAmount2476
-* https://www.reddit.com/user/move2usajobs-com
 * https://www.reddit.com/user/PM_ME_YOUR_CORRELATI
 * https://www.reddit.com/user/ZookeepergameBig3197
-* https://www.reddit.com/user/PackerBacker77
