@@ -71,25 +71,6 @@
 * https://www.reddit.com/user/TheAbstractedTempo/
 * https://www.reddit.com/user/LeadingInsanity21/
 
-**r/churning**
-* https://www.reddit.com/user/Existing_Flounder207/
-* https://www.reddit.com/user/Longjumping_Sand_638/
-* https://www.reddit.com/user/Icy-Wafer-5145/
-* https://www.reddit.com/user/GenerouslyWell/
-* https://www.reddit.com/user/No-Novel3910/
-* https://www.reddit.com/user/Fast_Trade_469/
-* https://www.reddit.com/user/Successful-Visit6072/
-* https://www.reddit.com/user/dutifulscenario439/
-* https://www.reddit.com/user/PatientlyVariable/
-* https://www.reddit.com/user/hesitant_chadwick/
-* _sometimes_
-  * r/passive_income
-  * r/flipping
-  * r/HENRYfinance
-  * r/creditcards
-  * r/Big4
-
-
 
 **r/creditcards**
 * https://www.reddit.com/user/Upbeat_Guidance_3863/
