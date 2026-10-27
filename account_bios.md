@@ -84,3 +84,5 @@ Some bots just have strange nonsensical bios/descriptions.
 * Connect-Beat-1896 - `beat-up typewriters. fresh coffee. horror marathons.`
 * Inside_Image_1384 - `vinyl alphabetized, mind elsewhere`
 * TomorrowWhite - `lucky ping pong ball and haunted paperbacks`
+* costly_tourist - `doodling on cafe napkins while my cat judges the paranormal activity in my man cave`
+* Rich-Appointment2977 - `Stationery hoarder with a label maker addiction`
