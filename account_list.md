@@ -153,3 +153,4 @@ r/travel bots
 * https://www.reddit.com/user/bad_whereabouts/
 * https://www.reddit.com/user/thunderousformality/
 * https://www.reddit.com/user/Southern-Mousse-3818/
+* https://www.reddit.com/user/WasteLock7297/
