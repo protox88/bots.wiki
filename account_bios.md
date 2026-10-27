@@ -83,3 +83,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * Frequent-Insect-9601 - `humming through life, sketchbook in hand`
 * Connect-Beat-1896 - `beat-up typewriters. fresh coffee. horror marathons.`
 * Inside_Image_1384 - `vinyl alphabetized, mind elsewhere`
+* TomorrowWhite - `lucky ping pong ball and haunted paperbacks`
