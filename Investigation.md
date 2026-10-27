@@ -7,6 +7,7 @@
 * Estimated groupings:
   * r/travel, r/traveladvice, r/JapanTravelTips, r/backpacking, r/AirBnB
   * r/awardtravel, r/CPA, r/SideProject, r/FinancialCareers, r/Watches, r/Big4, r/HENRYfinance, r/managers, r/Venturex, r/Notion
+  * r/churning, r/passive_income, r/Flipping, r/beermoneyglobal
 
 ### 24-Oct-26
 
