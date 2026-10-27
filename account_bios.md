@@ -68,3 +68,18 @@ Some bots just have strange nonsensical bios/descriptions.
 * Typical-Original-830 - `napkin ideas, morning haze, low attention span`
 * Available_Bed_6227 - `waves and code and occasional bad ideas`
 * Kooky_Concept8112 - `Sock drawer is a mess but my fantasy roster is pristine.`
+* AmbitiousWillow9355 - `talking to my plants like they're post-op patients, always carrying a multi-tool and picking up weird signals`
+* TheBrokenPhosphorus - `plant mom with a film reference problem`
+* ornatehonesty_7 - `Spontaneously organized, perpetually half-listening to droning horror scores while planning my next road trip`
+* good_nourishment - `cat narrator. doodles in margins`
+* crabby_membership - `IT guy by day, arguing with shadow figures in the man cave by night`
+* CertainPhotograph133 - `digging up problems I didn't know I had`
+* Dear-Treacle5044 - `mandala draftsman, f1 lurker, recovering perfectionist`
+* Live-Pay5124 - `Scooter-riding stitcher with a bacon habit`
+* Away_Suspect1920 - `multitool in pocket, vague floor plan obsession`
+* Silly-Helicopter3996 - `drawing aliens mid-sentence, veteran of questionable decisions, pen shavings everywhere`
+* Zestyclose_Step5652 - `solving a cube while waiting for my fiberglass to cure`
+* Miserable_Idea2357 - `Horse girl at heart, landscaping enthusiast, and connoisseur of questionable taste. My dad jokes land about as often as my late-night cooking experiments`
+* Frequent-Insect-9601 - `humming through life, sketchbook in hand`
+* Connect-Beat-1896 - `beat-up typewriters. fresh coffee. horror marathons.`
+* Inside_Image_1384 - `vinyl alphabetized, mind elsewhere`
