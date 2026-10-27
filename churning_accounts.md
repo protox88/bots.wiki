@@ -7,6 +7,11 @@
 * r/flipping
 * r/beermoneyglobal
 
+**Medium**
+* r/FetchReward
+* r/microsaas
+* r/Breakups
+
 **Low**
 * r/HENRYfinance
 * r/creditcards
@@ -14,6 +19,10 @@
 * r/workout
 * r/MechanicAdvice
 * r/widowers
+* r/Mommit
+* r/povertyfinance
+* r/Accounting
+* r/Monopoly_GO
 
 ### Accounts 
 
@@ -43,7 +52,6 @@
 * https://www.reddit.com/user/dutifulscenario439
 * https://www.reddit.com/user/insidious_developer
 * https://www.reddit.com/user/FudgeFew2696
-* https://www.reddit.com/user/Youcantryit3
 * https://www.reddit.com/user/Free_Presence_4422
 * https://www.reddit.com/user/Artistic_Pomelo_4268
 * https://www.reddit.com/user/circularwardrobe40
