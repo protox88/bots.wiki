@@ -62,3 +62,7 @@ Some bots just have strange nonsensical bios/descriptions.
 * Clean_Shirt_5436 - `Chronic insomniac with a soft spot for found footage and bad reality TV. Multi-tool in my bag, always`
 * Artistic_Pomelo_4268 - `Mismatched socks, bad puns, and a Knicks game on in the background`
 * Negative-Cook-49 - `Running on coffee and half-marathon training plans, perpetually organizing the chaos`
+* Dramatic-Hair7739 - `Thrift store regular with strong opinions, early mornings, and a horse that judges everyone.`
+* WateryOrganisation - `Books arranged by color, spontaneous road trips, calculating odds on fourth down`
+* Far_Simple1228 - `productivity rituals and a half-finished materia collection`
+* Typical-Original-830 - `napkin ideas, morning haze, low attention span`
