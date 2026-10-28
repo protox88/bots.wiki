@@ -220,3 +220,8 @@ The usual set of bots
 * https://www.reddit.com/user/GorgeousBabbling/
 * https://www.reddit.com/user/SereneThunder6564/
 * https://www.reddit.com/user/TheRabidVaccination/
+
+
+**28-Oct-26**
+* https://www.reddit.com/user/AwesomeDedication/
+* https://www.reddit.com/user/absurdpropensity/
