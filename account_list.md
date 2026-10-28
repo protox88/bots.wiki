@@ -2,7 +2,7 @@
 
 ### Comments
 
-* first set of comments:  https://imgur.com/a/CtCodDl
+* 22-Oct-26 to 25-Oct-26:  https://imgur.com/a/CtCodDl
 
 ### Common subreddits
 
