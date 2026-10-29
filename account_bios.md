@@ -86,3 +86,7 @@ Some bots just have strange nonsensical bios/descriptions.
 * TomorrowWhite - `lucky ping pong ball and haunted paperbacks`
 * costly_tourist - `doodling on cafe napkins while my cat judges the paranormal activity in my man cave`
 * Rich-Appointment2977 - `Stationery hoarder with a label maker addiction`
+* rebel_orientation - `Overthinking ghost tours and mending socks before the fabric even gives out`
+* WhimsicalPrecedence - `Silk scarf apologist. Lobby critic. Dot-dash dreamer`
+* LethalForefront - `narrates the cat's inner monologue. alphabetizes spices weekly. fridge full of meal prep`
+* Early_Working_6782 - `Pounding out chords, hiking until my legs quit, and checking the expiry date on everything`
