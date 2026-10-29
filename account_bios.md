@@ -14,6 +14,7 @@ Some bots just have strange nonsensical bios/descriptions.
 * UnpleasantTheology - `sequins, spontaneity, and a questionable sleep schedule`
 * thesoftemancipation - `Trying to unlearn the inner critic my parents installed, one dusty trail ride at a time`
 * OmniscientOwner - `Debates pizza toppings with the confidence of a man who alphabetizes his bookshelf`
+* Pretend_Flamingo_525 - `letters in the mail, model trains on the folding table`
 * fancy_phosphorus - `unreliable narrator. impulse shopper. fridge philosopher.`
 * VigorousFutility - `Slicing life into neat little sheets, one overthought decision at a time`
 * AlwaysTinted - `Knicks losses and 70s pulp horror double features keep the existential dread at bay`
