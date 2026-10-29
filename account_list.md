@@ -23,7 +23,7 @@
 
 ### Accounts
 
-**22-Oct-26 to 25-Oct-26:**
+**22-Oct-26 to 25-Oct-26 - (88):**
 
 * https://www.reddit.com/user/glittering_leasing/
 * https://www.reddit.com/user/MushroomFlashy6811/
@@ -114,7 +114,7 @@
 * https://www.reddit.com/user/EmploymentPerfect131/
 * https://www.reddit.com/user/SoftlyInquisitive/
 
-**26-Oct-26**
+**26-Oct-26 - (46)**
 * https://www.reddit.com/user/PettyLobster/
 * https://www.reddit.com/user/LimplySelf-assured/
 * https://www.reddit.com/user/OrdinaryTown61/
@@ -163,7 +163,7 @@
 * https://www.reddit.com/user/fertileresidency/
 * https://www.reddit.com/user/AnyOne27/
 
-**27-Oct-26**
+**27-Oct-26 - (53)**
 
 Different set of bots
 * https://www.reddit.com/user/Trick_Swordfish_9257/
@@ -223,7 +223,7 @@ The usual set of bots
 * https://www.reddit.com/user/TheRabidVaccination/
 
 
-**28-Oct-26**
+**28-Oct-26 - (45)**
 * https://www.reddit.com/user/AwesomeDedication/
 * https://www.reddit.com/user/absurdpropensity/
 * https://www.reddit.com/user/French_heath/
