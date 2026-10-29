@@ -91,3 +91,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * LethalForefront - `narrates the cat's inner monologue. alphabetizes spices weekly. fridge full of meal prep`
 * Early_Working_6782 - `Pounding out chords, hiking until my legs quit, and checking the expiry date on everything`
 * blank_schism - `glitter on my eyelids coffee in my veins`
+* PromptlyPessimistic - `scarves over suits. paint flecks everywhere. snack architect.`
