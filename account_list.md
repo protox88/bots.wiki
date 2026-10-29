@@ -263,3 +263,9 @@ The usual set of bots
 * https://www.reddit.com/user/rebel_orientation/
 * https://www.reddit.com/user/LethalForefront/
 * https://www.reddit.com/user/thevoluminouscircus/
+* https://www.reddit.com/user/Character_Bonus2579/
+* https://www.reddit.com/user/moaning_headcount/
+* https://www.reddit.com/user/hurtfulearnings/
+* https://www.reddit.com/user/blank_schism/
+* https://www.reddit.com/user/solidlyimminentjones/
+* https://www.reddit.com/user/Bright_Oil5700/
