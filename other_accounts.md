@@ -25,3 +25,8 @@
 
 **r/creditcards**
 * https://www.reddit.com/user/Upbeat_Guidance_3863/
+
+**r/povertyfinance**
+* https://www.reddit.com/user/PromptlyPessimistic/
+  * r/business, r/healthcare, r/Insurance, r/Adulting
+
