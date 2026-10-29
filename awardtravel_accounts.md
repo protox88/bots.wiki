@@ -57,3 +57,6 @@
 * https://www.reddit.com/user/Only-Will-6786/
 * https://www.reddit.com/user/Internal_Tomato_5885/
 * https://www.reddit.com/user/Razeghi-Charilus/
+* https://www.reddit.com/user/Ventouri_Mabire49/
+* https://www.reddit.com/user/Pretend_Flamingo_525/
+* https://www.reddit.com/user/Sensitive-Courage696/
