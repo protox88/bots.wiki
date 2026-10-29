@@ -258,3 +258,6 @@ The usual set of bots
 * https://www.reddit.com/user/easily_ill_cursor/
 * https://www.reddit.com/user/Early_Working_6782/
 * https://www.reddit.com/user/DisloyalSorcery/
+* https://www.reddit.com/user/Upstairs_Product_933/
+* https://www.reddit.com/user/rebel_orientation/
+* https://www.reddit.com/user/LethalForefront/
