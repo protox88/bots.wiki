@@ -30,6 +30,23 @@
 * https://www.reddit.com/user/PromptlyPessimistic/
   * r/business, r/healthcare, r/Insurance, r/Adulting
 
-**r/smallbusiness**
+
+**Finding Common Groups**
 * https://www.reddit.com/user/disastrousplurality/
-  * r/AppDevelopers, r/AppBusiness, r/OnlineDatingApps, r/AppDevelopers
+  * r/AppBusiness, r/smallbusiness, r/AppDevelopers, r/OnlineDatingApps, r/salesforce
+* https://www.reddit.com/user/elaboratetherapy/
+  * r/AppBusiness, r/AppDevelopers, r/salesforce, r/SaaS, r/SaasDevelopers
+* https://www.reddit.com/user/Inside-Muffin-1746/
+  * r/AppBusiness, r/SideProject, r/website, r/pressurewashing
+* https://www.reddit.com/user/TheCavernousFutility/
+  * r/AppBusiness, r/salesforce, r/ycombinator, r/EntrepreneurRideAlong
+* https://www.reddit.com/user/TheWomanlyHearth/
+  * r/AppBusiness, r/AppDevelopers, r/salesforce, r/EntrepreneurRideAlong
+* https://www.reddit.com/user/GlaringCampaign/
+  * r/AppBusiness, r/salesforce, r/ycombinator
+* https://www.reddit.com/user/Odd_Comedian_6061/
+  * r/AppBusiness, r/pressurewashing, r/bigseo, r/SideProject, r/website
+* https://www.reddit.com/user/SeverePatchwork/
+  * r/AppBusiness, r/salesforce, r/SaaS
+* https://www.reddit.com/user/MedicalEncouragement/
+  * r/AppBusiness, r/AppDevelopers, r/salesforce, r/SaasDevelopers
