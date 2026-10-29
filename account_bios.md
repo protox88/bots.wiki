@@ -92,3 +92,4 @@ Some bots just have strange nonsensical bios/descriptions.
 * Early_Working_6782 - `Pounding out chords, hiking until my legs quit, and checking the expiry date on everything`
 * blank_schism - `glitter on my eyelids coffee in my veins`
 * PromptlyPessimistic - `scarves over suits. paint flecks everywhere. snack architect.`
+* Key_Caregiver3445 - `painting my nails neon, thumbing through old paperbacks, and swearing at the knicks`
