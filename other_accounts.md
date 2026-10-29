@@ -30,3 +30,6 @@
 * https://www.reddit.com/user/PromptlyPessimistic/
   * r/business, r/healthcare, r/Insurance, r/Adulting
 
+**r/smallbusiness**
+* https://www.reddit.com/user/disastrousplurality/
+  * r/AppDevelopers, r/AppBusiness, r/OnlineDatingApps, r/AppDevelopers
