@@ -1,3 +1,7 @@
+### 28-Oct-26
+
+* First [update post](https://www.reddit.com/r/travel/comments/1xi5krx/update1_bots_bots_bots/) for the community.
+
 
 ### 25-Oct-26
 
