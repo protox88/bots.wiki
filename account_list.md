@@ -291,3 +291,4 @@ The usual set of bots
 * https://www.reddit.com/user/ReceptiveEliseo/
 * https://www.reddit.com/user/ProfRaton/
 * https://www.reddit.com/user/corruptputting/
+* https://www.reddit.com/user/BothSlide3115/
