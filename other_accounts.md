@@ -30,6 +30,9 @@
 * https://www.reddit.com/user/PromptlyPessimistic/
   * r/business, r/healthcare, r/Insurance, r/Adulting
 
+**finance-related subreddits**
+* https://www.reddit.com/user/Such_Parsnip_7661/
+  * r/binance, r/quantfinance, r/algotrading, r/Coinbase, r/Commodities, r/economy
 
 **Finding Common Groups**
 * https://www.reddit.com/user/disastrousplurality/
