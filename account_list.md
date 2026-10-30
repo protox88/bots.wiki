@@ -269,3 +269,13 @@ The usual set of bots
 * https://www.reddit.com/user/blank_schism/
 * https://www.reddit.com/user/solidlyimminentjones/
 * https://www.reddit.com/user/Bright_Oil5700/
+
+**29-Oct-26 - ()**
+https://www.reddit.com/user/Share3835/
+https://www.reddit.com/user/Ill-Range-4793/
+https://www.reddit.com/user/thedistinctsenator/
+https://www.reddit.com/user/KnowledgeablyFoamy/
+https://www.reddit.com/user/freelygamyheath/
+https://www.reddit.com/user/MerryInstruction/
+https://www.reddit.com/user/Gloomy_Shower2831/
+https://www.reddit.com/user/pointless_calamity/
